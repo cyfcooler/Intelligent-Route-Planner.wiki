@@ -1,4 +1,4 @@
-# Prerequisite
+## Prerequisite
 
 1. Install nodejs: https://nodejs.org/download/
 
@@ -10,7 +10,7 @@
 
 5. Run "npm install mongodb" in cmd console. NOTE: If your OS is Windows and installs Visual Studio 2010/2012/2013, then you need add option "-msvs_version=2010/2012/2013" or add a new environment variable "GYP_MSVS_VERSION=2010/2012/2013" when run this step.
 
-# Run in console
+## Run in console
 
 1. Git clone https://github.com/cyfcooler/Intelligent-Route-Planner.git to your GitHub folder.
 
@@ -26,7 +26,7 @@
 		
 5. Start a sample run like "node runInConsole.js 2015-04-30 BJP SHH time", and if you saw the result, then it means your environment is complete. (BJP and SHH is the station code, which can be found in Intelligent-Route-Planner\source\crawler\train\data\station.js)
 
-# Run in Http server:
+## Run in Http server:
 1. Go to Intelligent-Route-Planner\source\express under your GitHub folder, and run "npm start". It will start a Http server, and you can saw message from console like this:
 
 		> express@0.0.0 start C:\Users\yifche\Documents\GitHub\Intelligent-Route-Planner\source\express
@@ -34,6 +34,6 @@
 		
 2. Open your browser, and visit http://localhost:3000/. You can see a web page, and can query train here.
 
-# Run crawler:
+## Run crawler:
 
 Currently the crawler is written by node.js. You can see the whole process in Intelligent-Route-Planner\source\crawler\train\readme.txt. Sample run is like: node getStation.js XXXX (XXXX is 验证码 from https://kyfw.12306.cn/otn/czxx/init). NOTE: you should also change the Cookie in getStation.js file, which can be gotten by Fiddler :-)
